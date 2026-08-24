@@ -1,0 +1,48 @@
+# Node dependency folders
+node_modules/
+.npm
+/frontend/dist/
+/frontend/build/
+
+# Python caching and environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Databases and Local Storage
+*.db
+/backend/forensics.db
+/backend/uploads/
+/backend/reports/
+/backend/app/forensics.db
+/backend/app/uploads/
+/backend/app/reports/
+/uploads/
+/reports/
+
+# IDE configurations
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Environment secret overrides
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local

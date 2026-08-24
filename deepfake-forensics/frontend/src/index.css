@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #05080f;
+    color: #f1f5f9;
+    font-family: 'Outfit', sans-serif;
+  }
+
+  code, pre {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Glassmorphism utility card */
+.glass-panel {
+  background: rgba(15, 22, 38, 0.65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-panel-glow {
+  background: rgba(15, 22, 38, 0.65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(0, 210, 255, 0.25);
+  box-shadow: 0 0 15px rgba(0, 210, 255, 0.08);
+}
+
+/* Custom Scrollbar for forensics look */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #05080f;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00d2ff;
+}
+
+/* Custom styling for react-flow nodes in dark mode */
+.react-flow__node {
+  background: #0f1626 !important;
+  color: #f8fafc !important;
+  border: 1px solid #1f293d !important;
+  border-radius: 8px !important;
+  padding: 10px !important;
+  font-family: 'Outfit', sans-serif !important;
+}
+
+.react-flow__node.selected {
+  border-color: #00d2ff !important;
+  box-shadow: 0 0 10px rgba(0, 210, 255, 0.2) !important;
+}
+
+.react-flow__handle {
+  background: #00d2ff !important;
+}
+
+.react-flow__edge-path {
+  stroke: #1f293d !important;
+  stroke-width: 2 !important;
+}
