@@ -1,0 +1,37 @@
+# Node dependencies (10,000+ package files)
+**/node_modules/
+**/.npm/
+**/dist/
+**/build/
+
+# Python compiled bytecode and caches
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+**/venv/
+**/.venv/
+**/env/
+pip-log.txt
+
+# Databases and Local Uploads
+**/*.db
+**/uploads/
+**/reports/
+
+# IDE configurations
+**/.vscode/
+**/.idea/
+**/*.suo
+**/*.ntvs*
+**/*.njsproj
+**/*.sln
+**/*.swp
+
+# OS generated files
+**/.DS_Store
+**/Thumbs.db
+
+# Environment variables
+**/.env
+**/.env.*
